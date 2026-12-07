@@ -20,12 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.4/XIVFleetCompanion-2.7.4.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.4/XIVFleetCompanion-2.7.4.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.5.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.4/XIVFleetCompanion-2.7.4.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796360857,
+    "LastUpdate": 1796601786,
     "Changelog": "### New\n- Subs: how many subs follow Fight Club's builds, above the table: \"Fight Club builds: 212 of 320 subs\" (the subs with Fight Club builds ticked, of all your built subs), in the app and the plugin alike.\n- Levelling Plan: \"A new Free Company\" in Sectors explored by, above your Free Companies: plans a sub for a Free Company that has explored nothing yet (only A and B discovered), opening more on the way. For one sub (every sub in a Free Company plans from that Free Company's own sectors).\n\n### Fixed\n- Levelling Plan: the part swap lines were cut off after \"At rank N:\" (since 2.6.1): the part, what it gives and how much sooner show again, across the table.\n- Tables on pages that scroll (Levelling Plan stages, Supplies, Free Companies) ended early when a row wrapped onto more lines, so the text under them was drawn over their last rows. They now end where their rows do.",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "2.7.5.1",
+    "TestingDalamudApiLevel": 15
   }
 ]
