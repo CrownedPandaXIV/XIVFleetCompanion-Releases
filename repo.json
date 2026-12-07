@@ -3,7 +3,7 @@
     "Author": "CrownedPandaXIV",
     "Name": "XIV Fleet Companion",
     "InternalName": "XIVFleetCompanion",
-    "AssemblyVersion": "2.7.4.5",
+    "AssemblyVersion": "2.7.5.3",
     "Description": "Got a massive fleet of submarines? Always struggling to see which ones need upgrades? Wanna see your multi-account fleet at a glance? Give this a try!\n\nSubs and their routes, supplies, parts, retainers, Free Companies, inventories, income, the market and trends, all in the game. Keep your fleet on this PC with nothing else to install, or share it between PCs (and with the free Windows app) through a database. Type /xivfleet to start.\n\nNeeds:\n• AutoRetainer (from https://love.puni.sh/ment.json)\n\nWorks best with:\n• Allagan Tools: bags, retainers' items and FC chests\n• FC Tracker (from https://puni.sh/api/repository/erdelf): FC houses\n• Submarine Tracker: voyage loot\n\nThanks to kawaii, NightmareXIV and the Puni.sh team (AutoRetainer), Critical_Impact (Allagan Tools), erdelf (FC Tracker) and Infi (Submarine Tracker) for their plugins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/CrownedPandaXIV/XIVFleetCompanion",
@@ -19,15 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.4/XIVFleetCompanion-2.7.4.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.5.2.zip",
-    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.4/XIVFleetCompanion-2.7.4.zip",
+    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.5/XIVFleetCompanion-2.7.5.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.5/XIVFleetCompanion-2.7.5.zip",
+    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.5/XIVFleetCompanion-2.7.5.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796606293,
-    "Changelog": "### New\n- Subs: how many subs follow Fight Club's builds, above the table: \"Fight Club builds: 212 of 320 subs\" (the subs with Fight Club builds ticked, of all your built subs), in the app and the plugin alike.\n- Levelling Plan: \"A new Free Company\" in Sectors explored by, above your Free Companies: plans a sub for a Free Company that has explored nothing yet (only A and B discovered), opening more on the way. For one sub (every sub in a Free Company plans from that Free Company's own sectors).\n\n### Fixed\n- Levelling Plan: the part swap lines were cut off after \"At rank N:\" (since 2.6.1): the part, what it gives and how much sooner show again, across the table.\n- Tables on pages that scroll (Levelling Plan stages, Supplies, Free Companies) ended early when a row wrapped onto more lines, so the text under them was drawn over their last rows. They now end where their rows do.",
+    "LastUpdate": 1796607298,
+    "Changelog": "### Fixed\n- FC points dropped to 0 for an hour at a time (Trends dipped by a Free Company's whole points, then came back): just after AutoRetainer logs a character in, FC Tracker can give 0 for a Free Company whose points it hasn't read yet, and that 0 was recorded. It's now skipped: the Free Company keeps its last points, in Trends and on the Free Companies list. The dips already in your Trends history are taken out once (an FC points 0 with real points before and after it), by the plugin or the app 1.13.7, whichever runs first.",
     "IsHide": false,
-    "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "2.7.5.2",
-    "TestingDalamudApiLevel": 15
+    "IsTestingExclusive": false
   }
 ]
