@@ -20,12 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.7/XIVFleetCompanion-2.7.7.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.7/XIVFleetCompanion-2.7.7.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.8.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.7/XIVFleetCompanion-2.7.7.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796851263,
+    "LastUpdate": 1796860656,
     "Changelog": "### Changed\n- Matched to the app (parity audit):\n- Income: the Subs tab opens with the app's three cards, Fleet real net per day, Against expected and Below expected (\"Nobody\" when no one is), and the app's note under them, which now also says how many characters with no subs built are left out. The market columns explain their prices on hover.\n- Supplies: Fleet use per day, To last N days, buy, and Runs out first are cards, as in the app.\n- Market: Fleet gil and Up for sale are cards, as in the app.\n- Voyage Planner: the gil card reads \"expected, at vendor prices (salvage at the Salvage page's)\".\n- Subs: \"Back\" says \"Back and waiting to be collected\" on hover.\n- Shopping List: \"Buy from vendors\" with nothing in it says \"Nothing on this list is sold by a vendor.\"; its checkbox no longer has a hover.\n- Trends: the character tile is \"FC points (as FC leader)\" and, when empty, says it is recorded only for a character that leads its Free Company. \"Remove one to add another.\", and the × hovers \"Remove\".\n- Parts: with nothing to change, \"No needs found - every sub matches its target build.\" (with Look ahead on, \"..., with no new build due in that time.\").\n- PCs: a plugin too old for the app shows \"(update)\" in red, with \"Too old for this app: update the plugin to 0.14.0 or newer\"; an older one says only \"Older than X on another PC\".\n- Characters: the \"not synced\" and \"Synced by\" hovers and the Remove hover use the app's wording (the \"Synced by\" hover no longer says \"in this game\" when another PC syncs the character).\n- Account bands: one row reads \"1 part\", \"1 character\" or \"1 Free Company\", not \"1 parts\".\n- Free Companies: the House hover shows just the date it can bid from, and the Last entered hover just the date.",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "2.7.8.1",
+    "TestingDalamudApiLevel": 15
   }
 ]
