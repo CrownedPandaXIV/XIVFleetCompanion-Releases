@@ -3,7 +3,7 @@
     "Author": "CrownedPandaXIV",
     "Name": "XIV Fleet Companion",
     "InternalName": "XIVFleetCompanion",
-    "AssemblyVersion": "2.7.14.2",
+    "AssemblyVersion": "2.7.15.2",
     "Description": "Got a massive fleet of submarines? Always struggling to see which ones need upgrades? Wanna see your multi-account fleet at a glance? Give this a try!\n\nSubs and their routes, supplies, parts, retainers, Free Companies, inventories, income, the market and trends, all in the game. Keep your fleet on this PC with nothing else to install, or share it between PCs (and with the free Windows app) through a database. Type /xivfleet to start.\n\nNeeds:\n• AutoRetainer (from https://love.puni.sh/ment.json)\n\nWorks best with:\n• Allagan Tools: bags, retainers' items and FC chests\n• FC Tracker (from https://puni.sh/api/repository/erdelf): FC houses\n• Submarine Tracker: voyage loot\n\nThanks to kawaii, NightmareXIV and the Puni.sh team (AutoRetainer), Critical_Impact (Allagan Tools), erdelf (FC Tracker) and Infi (Submarine Tracker) for their plugins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/CrownedPandaXIV/XIVFleetCompanion",
@@ -19,15 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.14/XIVFleetCompanion-2.7.14.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.15.1.zip",
-    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.14/XIVFleetCompanion-2.7.14.zip",
+    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.15/XIVFleetCompanion-2.7.15.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.15/XIVFleetCompanion-2.7.15.zip",
+    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.15/XIVFleetCompanion-2.7.15.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796944183,
-    "Changelog": "### Changed\n- Free Company Inventory matched to the app: the \"Aggregate totals across selected FCs\" box, one row per item with its total, most held first (the column choices are hidden while it's on).",
+    "LastUpdate": 1796946223,
+    "Changelog": "### Changed\n- More matched to the app (parity audit):\n- Trends: the note under the chart reads as the app's.\n- Parts, Sub Rules: the button is \"Add Rule\".\n- Income: the Route column has no hover, as the app.\n- Compare Builds: the Voyage heading names where market prices are from, and the note under the table no longer repeats it.\n- Gil & Market: old live prices \"update at the next refresh\"; no loading lines while live prices are fetched.\n- Build Finder: no \"Your parts haven't been read yet\" line.\n- Settings: the Import Fight Club Data button has no hover (the note beside it says the same).",
     "IsHide": false,
-    "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "2.7.15.1",
-    "TestingDalamudApiLevel": 15
+    "IsTestingExclusive": false
   }
 ]
