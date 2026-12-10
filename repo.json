@@ -20,12 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.9/XIVFleetCompanion-2.7.9.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.9/XIVFleetCompanion-2.7.9.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.10.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.9/XIVFleetCompanion-2.7.9.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796875093,
+    "LastUpdate": 1796876266,
     "Changelog": "### Changed\n- Matched to the app (parity audit):\n- Market: Undercut Listings no longer has a Total column; in Listings Unsold for a While, Total comes before the Market on columns. The Account column shows by default. Up for is no longer amber, and Vendor price and \"None\" are no longer dimmed.\n- PCs: the account is its own Account column after PC, not in brackets beside the PC's name.\n- Retainers: Owner comes before Retainer.\n- A table whose columns you've already chosen keeps your choice; \"Reset columns\" brings the new order.\n- Gil in gold everywhere: every gil amount that wasn't green, amber or red is now gold, as in the app: Market's Cheaper by, Vendor price and rival prices, a gain of 0 on Routes, the repair figures in the Planner's Repairs note, each account's figure under Salvage brought back, and the gil columns you can add to tables.",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "2.7.10.1",
+    "TestingDalamudApiLevel": 15
   }
 ]
