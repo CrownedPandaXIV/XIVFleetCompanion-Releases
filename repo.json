@@ -20,12 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.10/XIVFleetCompanion-2.7.10.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.10/XIVFleetCompanion-2.7.10.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.11.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.10/XIVFleetCompanion-2.7.10.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796876768,
+    "LastUpdate": 1796881673,
     "Changelog": "### Changed\n- Matched to the app (parity audit):\n- Roster: Synced by and FC points show by default. When What do you run? is retainers only, Ceruleum, Repair kits and Submarines start hidden; when it's subs only, Retainers does. They can still be added in Columns.\n- PCs: Venture Log shows by default.\n- A table whose columns you've already chosen keeps your choice; \"Reset columns\" brings the new defaults.",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "2.7.11.1",
+    "TestingDalamudApiLevel": 15
   }
 ]
