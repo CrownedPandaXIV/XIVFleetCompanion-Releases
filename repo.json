@@ -20,12 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.14/XIVFleetCompanion-2.7.14.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.14/XIVFleetCompanion-2.7.14.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.15.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.14/XIVFleetCompanion-2.7.14.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796916861,
+    "LastUpdate": 1796944183,
     "Changelog": "### Changed\n- Free Company Inventory matched to the app: the \"Aggregate totals across selected FCs\" box, one row per item with its total, most held first (the column choices are hidden while it's on).",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "2.7.15.1",
+    "TestingDalamudApiLevel": 15
   }
 ]
