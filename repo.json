@@ -3,7 +3,7 @@
     "Author": "CrownedPandaXIV",
     "Name": "XIV Fleet Companion",
     "InternalName": "XIVFleetCompanion",
-    "AssemblyVersion": "2.7.8.2",
+    "AssemblyVersion": "2.7.9.4",
     "Description": "Got a massive fleet of submarines? Always struggling to see which ones need upgrades? Wanna see your multi-account fleet at a glance? Give this a try!\n\nSubs and their routes, supplies, parts, retainers, Free Companies, inventories, income, the market and trends, all in the game. Keep your fleet on this PC with nothing else to install, or share it between PCs (and with the free Windows app) through a database. Type /xivfleet to start.\n\nNeeds:\n• AutoRetainer (from https://love.puni.sh/ment.json)\n\nWorks best with:\n• Allagan Tools: bags, retainers' items and FC chests\n• FC Tracker (from https://puni.sh/api/repository/erdelf): FC houses\n• Submarine Tracker: voyage loot\n\nThanks to kawaii, NightmareXIV and the Puni.sh team (AutoRetainer), Critical_Impact (Allagan Tools), erdelf (FC Tracker) and Infi (Submarine Tracker) for their plugins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/CrownedPandaXIV/XIVFleetCompanion",
@@ -19,15 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.8/XIVFleetCompanion-2.7.8.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.9.3.zip",
-    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.8/XIVFleetCompanion-2.7.8.zip",
+    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.9/XIVFleetCompanion-2.7.9.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.9/XIVFleetCompanion-2.7.9.zip",
+    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.9/XIVFleetCompanion-2.7.9.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796874749,
-    "Changelog": "### Changed\n- Matched to the app (parity audit):\n- Voyage Planner: the cards' notes read as the app's: \"sent out again as soon as it's back (N voyages a day)\", \"with the bonus it's sure of; up to N with luck\", and \"X gil a day at Y a kit; parts last N voyages\" (or \"Set the repair kit price on the Supplies page for the gil; ...\"). The market-price note no longer has a hover.\n- Subs: with no subs built, \"No built submarines found.\" The Next rank hover says the bonus is used \"once the plugin (0.7.0+) has recorded a few of its voyages\".\n- Income: an Expected \"—\" no longer has a hover; the unmatched-subs hover says \"does not list\".\n- Market: the Undercut Listings and Listings Unsold notes read as the app's; the separate \"Live Market Prices is off\" line is gone (the Listings Unsold note says so instead).\n- Supplies: the repair kit price hover reads as the app's.\n- Character Roster: the low ceruleum and repair kit hovers no longer give the number, as the app's.\n- PCs: \"the Roster's Synced by column\", and the database-moved note points to the Remove button.",
+    "LastUpdate": 1796875093,
+    "Changelog": "### Changed\n- Matched to the app (parity audit):\n- Market: Undercut Listings no longer has a Total column; in Listings Unsold for a While, Total comes before the Market on columns. The Account column shows by default. Up for is no longer amber, and Vendor price and \"None\" are no longer dimmed.\n- PCs: the account is its own Account column after PC, not in brackets beside the PC's name.\n- Retainers: Owner comes before Retainer.\n- A table whose columns you've already chosen keeps your choice; \"Reset columns\" brings the new order.\n- Gil in gold everywhere: every gil amount that wasn't green, amber or red is now gold, as in the app: Market's Cheaper by, Vendor price and rival prices, a gain of 0 on Routes, the repair figures in the Planner's Repairs note, each account's figure under Salvage brought back, and the gil columns you can add to tables.",
     "IsHide": false,
-    "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "2.7.9.3",
-    "TestingDalamudApiLevel": 15
+    "IsTestingExclusive": false
   }
 ]
