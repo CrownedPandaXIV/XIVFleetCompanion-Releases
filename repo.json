@@ -20,14 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.12/XIVFleetCompanion-2.7.12.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.13.1.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.14.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.12/XIVFleetCompanion-2.7.12.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796915535,
+    "LastUpdate": 1796915962,
     "Changelog": "### Changed\n- Matched to the app (parity audit): the Summary's trend charts leave out Ceruleum, Repair kits and Salvage value when What do you run? is retainers only, rather than when no subs have been read.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "2.7.13.1",
+    "TestingAssemblyVersion": "2.7.14.1",
     "TestingDalamudApiLevel": 15
   }
 ]
