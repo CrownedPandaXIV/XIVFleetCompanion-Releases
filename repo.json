@@ -3,7 +3,7 @@
     "Author": "CrownedPandaXIV",
     "Name": "XIV Fleet Companion",
     "InternalName": "XIVFleetCompanion",
-    "AssemblyVersion": "2.7.16.2",
+    "AssemblyVersion": "2.7.17.2",
     "Description": "Got a massive fleet of submarines? Always struggling to see which ones need upgrades? Wanna see your multi-account fleet at a glance? Give this a try!\n\nSubs and their routes, supplies, parts, retainers, Free Companies, inventories, income, the market and trends, all in the game. Keep your fleet on this PC with nothing else to install, or share it between PCs (and with the free Windows app) through a database. Type /xivfleet to start.\n\nNeeds:\n• AutoRetainer (from https://love.puni.sh/ment.json)\n\nWorks best with:\n• Allagan Tools: bags, retainers' items and FC chests\n• FC Tracker (from https://puni.sh/api/repository/erdelf): FC houses\n• Submarine Tracker: voyage loot\n\nThanks to kawaii, NightmareXIV and the Puni.sh team (AutoRetainer), Critical_Impact (Allagan Tools), erdelf (FC Tracker) and Infi (Submarine Tracker) for their plugins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/CrownedPandaXIV/XIVFleetCompanion",
@@ -19,15 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.16/XIVFleetCompanion-2.7.16.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.17.1.zip",
-    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.16/XIVFleetCompanion-2.7.16.zip",
+    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.17/XIVFleetCompanion-2.7.17.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.17/XIVFleetCompanion-2.7.17.zip",
+    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.17/XIVFleetCompanion-2.7.17.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796954259,
-    "Changelog": "### Changed\n- Income, live prices as the app's: at the top of Loot per Voyage and Retainer Ventures, which worlds the live prices are from and how they're picked, the prices adjusted for odd listings, and, when some are from an earlier check, the date and time and why (or, when none arrived, why and that vendor prices are shown). The short \"Live prices didn't arrive\" and \"Working out market prices...\" lines are gone, as in the app.",
+    "LastUpdate": 1796974530,
+    "Changelog": "### Changed\n- More matched to the app (parity audit):\n- Supplies: \"Use over the last [N days]\", and no hovers on it or on \"Buy enough for\".\n- Income: no hover on \"Income over the last\".\n- Parts, Sub Rules: no note above the table.\n- Shopping List: no hover on Copy as Text.\n- Subs, Repair in: before a workshop reading, the hover says \"the plugin reads them while…\", as the app's.",
     "IsHide": false,
-    "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "2.7.17.1",
-    "TestingDalamudApiLevel": 15
+    "IsTestingExclusive": false
   }
 ]
