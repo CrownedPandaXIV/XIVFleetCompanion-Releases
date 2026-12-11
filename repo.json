@@ -20,12 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.17/XIVFleetCompanion-2.7.17.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.17/XIVFleetCompanion-2.7.17.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.19.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.17/XIVFleetCompanion-2.7.17.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796974530,
+    "LastUpdate": 1796981894,
     "Changelog": "### Changed\n- More matched to the app (parity audit):\n- Supplies: \"Use over the last [N days]\", and no hovers on it or on \"Buy enough for\".\n- Income: no hover on \"Income over the last\".\n- Parts, Sub Rules: no note above the table.\n- Shopping List: no hover on Copy as Text.\n- Subs, Repair in: before a workshop reading, the hover says \"the plugin reads them while…\", as the app's.",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "2.7.19.1",
+    "TestingDalamudApiLevel": 15
   }
 ]
