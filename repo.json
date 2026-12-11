@@ -20,14 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.19/XIVFleetCompanion-2.7.19.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.20.1.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.21.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.19/XIVFleetCompanion-2.7.19.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1797018208,
+    "LastUpdate": 1797029754,
     "Changelog": "### Changed\n- Backups, Database tools and the fleet file backups matched to the app: the same order, labels, notes and buttons. Backups: \"Backups of the shared database\", daily checkbox first, Backup folder and Second copy with Browse..., Undo changes, Back up now, and Restore with the app's warning. Database tools: New database, Move the database here (checks by itself), Let other PCs connect, Leftovers (with a confirm before removing), \"Connect another PC\" (renamed from \"What another PC needs\"), Found a problem? and Remove everything use the app's wording. Fleet file: \"Backed up as X.\", and an Open the folder button.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "2.7.20.1",
+    "TestingAssemblyVersion": "2.7.21.1",
     "TestingDalamudApiLevel": 15
   }
 ]
