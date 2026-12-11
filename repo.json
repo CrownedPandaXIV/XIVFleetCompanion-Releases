@@ -3,7 +3,7 @@
     "Author": "CrownedPandaXIV",
     "Name": "XIV Fleet Companion",
     "InternalName": "XIVFleetCompanion",
-    "AssemblyVersion": "2.7.17.2",
+    "AssemblyVersion": "2.7.19.2",
     "Description": "Got a massive fleet of submarines? Always struggling to see which ones need upgrades? Wanna see your multi-account fleet at a glance? Give this a try!\n\nSubs and their routes, supplies, parts, retainers, Free Companies, inventories, income, the market and trends, all in the game. Keep your fleet on this PC with nothing else to install, or share it between PCs (and with the free Windows app) through a database. Type /xivfleet to start.\n\nNeeds:\n• AutoRetainer (from https://love.puni.sh/ment.json)\n\nWorks best with:\n• Allagan Tools: bags, retainers' items and FC chests\n• FC Tracker (from https://puni.sh/api/repository/erdelf): FC houses\n• Submarine Tracker: voyage loot\n\nThanks to kawaii, NightmareXIV and the Puni.sh team (AutoRetainer), Critical_Impact (Allagan Tools), erdelf (FC Tracker) and Infi (Submarine Tracker) for their plugins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/CrownedPandaXIV/XIVFleetCompanion",
@@ -19,15 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.17/XIVFleetCompanion-2.7.17.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.19.1.zip",
-    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.17/XIVFleetCompanion-2.7.17.zip",
+    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.19/XIVFleetCompanion-2.7.19.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.19/XIVFleetCompanion-2.7.19.zip",
+    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.19/XIVFleetCompanion-2.7.19.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796981894,
-    "Changelog": "### Changed\n- More matched to the app (parity audit):\n- Supplies: \"Use over the last [N days]\", and no hovers on it or on \"Buy enough for\".\n- Income: no hover on \"Income over the last\".\n- Parts, Sub Rules: no note above the table.\n- Shopping List: no hover on Copy as Text.\n- Subs, Repair in: before a workshop reading, the hover says \"the plugin reads them while…\", as the app's.",
+    "LastUpdate": 1796986054,
+    "Changelog": "### Changed\n- Backups, Database tools and the fleet file backups matched to the app: the same order, labels, notes and buttons. Backups: \"Backups of the shared database\", daily checkbox first, Backup folder and Second copy with Browse..., Undo changes, Back up now, and Restore with the app's warning. Database tools: New database, Move the database here (checks by itself), Let other PCs connect, Leftovers (with a confirm before removing), \"Connect another PC\" (renamed from \"What another PC needs\"), Found a problem? and Remove everything use the app's wording. Fleet file: \"Backed up as X.\", and an Open the folder button.",
     "IsHide": false,
-    "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "2.7.19.1",
-    "TestingDalamudApiLevel": 15
+    "IsTestingExclusive": false
   }
 ]
