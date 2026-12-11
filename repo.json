@@ -20,12 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.16/XIVFleetCompanion-2.7.16.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.16/XIVFleetCompanion-2.7.16.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.17.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.16/XIVFleetCompanion-2.7.16.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796952664,
+    "LastUpdate": 1796954259,
     "Changelog": "### Changed\n- Income, live prices as the app's: at the top of Loot per Voyage and Retainer Ventures, which worlds the live prices are from and how they're picked, the prices adjusted for odd listings, and, when some are from an earlier check, the date and time and why (or, when none arrived, why and that vendor prices are shown). The short \"Live prices didn't arrive\" and \"Working out market prices...\" lines are gone, as in the app.",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "2.7.17.1",
+    "TestingDalamudApiLevel": 15
   }
 ]
