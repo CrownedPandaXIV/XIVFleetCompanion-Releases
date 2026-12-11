@@ -20,12 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.15/XIVFleetCompanion-2.7.15.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.15/XIVFleetCompanion-2.7.15.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.16.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.15/XIVFleetCompanion-2.7.15.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1796946223,
+    "LastUpdate": 1796947745,
     "Changelog": "### Changed\n- More matched to the app (parity audit):\n- Trends: the note under the chart reads as the app's.\n- Parts, Sub Rules: the button is \"Add Rule\".\n- Income: the Route column has no hover, as the app.\n- Compare Builds: the Voyage heading names where market prices are from, and the note under the table no longer repeats it.\n- Gil & Market: old live prices \"update at the next refresh\"; no loading lines while live prices are fetched.\n- Build Finder: no \"Your parts haven't been read yet\" line.\n- Settings: the Import Fight Club Data button has no hover (the note beside it says the same).",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "2.7.16.1",
+    "TestingDalamudApiLevel": 15
   }
 ]
