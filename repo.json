@@ -3,7 +3,7 @@
     "Author": "CrownedPandaXIV",
     "Name": "XIV Fleet Companion",
     "InternalName": "XIVFleetCompanion",
-    "AssemblyVersion": "2.7.31.2",
+    "AssemblyVersion": "2.7.35.2",
     "Description": "Got a massive fleet of submarines? Always struggling to see which ones need upgrades? Wanna see your multi-account fleet at a glance? Give this a try!\n\nSubs and their routes, supplies, parts, retainers, Free Companies, inventories, income, the market and trends, all in the game. Keep your fleet on this PC with nothing else to install, or share it between PCs (and with the free Windows app) through a database. Type /xivfleet to start.\n\nNeeds:\n• AutoRetainer (from https://love.puni.sh/ment.json)\n\nWorks best with:\n• Allagan Tools: bags, retainers' items and FC chests\n• FC Tracker (from https://puni.sh/api/repository/erdelf): FC houses\n• Submarine Tracker: voyage loot\n\nThanks to kawaii, NightmareXIV and the Puni.sh team (AutoRetainer), Critical_Impact (Allagan Tools), erdelf (FC Tracker) and Infi (Submarine Tracker) for their plugins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/CrownedPandaXIV/XIVFleetCompanion",
@@ -19,15 +19,13 @@
     "LoadPriority": 0,
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.31/XIVFleetCompanion-2.7.31.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.35.1.zip",
-    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.31/XIVFleetCompanion-2.7.31.zip",
+    "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.35/XIVFleetCompanion-2.7.35.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.35/XIVFleetCompanion-2.7.35.zip",
+    "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.35/XIVFleetCompanion-2.7.35.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1797832626,
-    "Changelog": "### Fixed\n- Numbers no longer run into the next column: every right-aligned value in a table keeps about a character's room before its column's edge, so a number followed by a column of text (\"1 Armoury chest\") reads apart. A column fitted to its contents (double-click its edge) keeps the room.\n- Inventory, Where Is It?: Quantity is a column of its own width, fitted to its contents and dragged wider or narrower as any other, with the empty space after it, instead of stretching to the window's right edge.",
+    "LastUpdate": 1797834806,
+    "Changelog": "### Fixed\n- Database connections closed on unload: when the plugin updates, reloads or the game closes, the connections it kept open for reuse are closed at once, rather than sitting on the database server (counting towards its connection limit) until they time out.\n- Background work stops on unload: Route Finder, Compare Builds and Levelling Plan work still running is cancelled, rather than carrying on after the plugin is gone.\n- No folder check on the game's thread: with shared backups on, the once-a-minute look at whether a backup is due (its settings file and the backups folder) runs in the background, so a slow network or synced folder can't make the game hitch.",
     "IsHide": false,
-    "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "2.7.35.1",
-    "TestingDalamudApiLevel": 15
+    "IsTestingExclusive": false
   }
 ]
