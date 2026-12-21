@@ -20,14 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.31/XIVFleetCompanion-2.7.31.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.33.1.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.34.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.31/XIVFleetCompanion-2.7.31.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1797675258,
+    "LastUpdate": 1797830967,
     "Changelog": "### Fixed\n- Numbers no longer run into the next column: every right-aligned value in a table keeps about a character's room before its column's edge, so a number followed by a column of text (\"1 Armoury chest\") reads apart. A column fitted to its contents (double-click its edge) keeps the room.\n- Inventory, Where Is It?: Quantity is a column of its own width, fitted to its contents and dragged wider or narrower as any other, with the empty space after it, instead of stretching to the window's right edge.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "2.7.33.1",
+    "TestingAssemblyVersion": "2.7.34.1",
     "TestingDalamudApiLevel": 15
   }
 ]
