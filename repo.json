@@ -20,12 +20,14 @@
     "Punchline": "Here to help manage your EMPIAH!",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.35/XIVFleetCompanion-2.7.35.zip",
-    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.35/XIVFleetCompanion-2.7.35.zip",
+    "DownloadLinkTesting": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/testing/XIVFleetCompanion-2.7.36.1.zip",
     "DownloadLinkUpdate": "https://github.com/CrownedPandaXIV/XIVFleetCompanion/releases/download/v2.7.35/XIVFleetCompanion-2.7.35.zip",
     "IconUrl": "https://raw.githubusercontent.com/CrownedPandaXIV/XIVFleetCompanion/master/Data/submarine.png",
-    "LastUpdate": 1797834806,
+    "LastUpdate": 1798430044,
     "Changelog": "### Fixed\n- Database connections closed on unload: when the plugin updates, reloads or the game closes, the connections it kept open for reuse are closed at once, rather than sitting on the database server (counting towards its connection limit) until they time out.\n- Background work stops on unload: Route Finder, Compare Builds and Levelling Plan work still running is cancelled, rather than carrying on after the plugin is gone.\n- No folder check on the game's thread: with shared backups on, the once-a-minute look at whether a backup is due (its settings file and the backups folder) runs in the background, so a slow network or synced folder can't make the game hitch.",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "2.7.36.1",
+    "TestingDalamudApiLevel": 15
   }
 ]
